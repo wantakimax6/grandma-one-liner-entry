@@ -1,0 +1,1 @@
+{"description":"Grandma's Funniest One-Liner entry for make.fun: one grandma text, at most 120 characters.","license":"MIT","name":"grandma-one-liner-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
